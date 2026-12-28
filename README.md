@@ -226,3 +226,18 @@ GitHub: https://github.com/educationsha
 ## License and Data Rights
 
 No explicit open-source license is currently declared. Verify dataset provenance, research-participant/privacy considerations, laboratory data rights, and third-party material licensing before redistribution or commercial reuse.
+
+
+## Additional Dataset: Modelled Groundwater Scenarios
+
+A separate modelled dataset has been prepared for exploratory testing and pipeline validation:
+
+- Intended file: `data/tiruvallur_groundwater_modelled_dataset.csv`
+- Records in supplied file: 181 rows, including one units-definition row (180 scenario records).
+- Fields: 57, including site metadata, coordinates, well/aquifer descriptors, seasonal labels, field and laboratory chemistry, hydrochemical indices, QA/QC fields, and provenance.
+- Provenance: model-generated scenarios; **not field observations or laboratory measurements**.
+- Intended use: software validation, exploratory modelling, and testing of data-processing workflows only.
+
+Do not combine these modelled scenarios with the measured pre-/post-monsoon datasets as if they were observations. Keep the provenance and qualifier fields intact, exclude the units-definition row during numeric analysis, and report modelled and measured results separately. Do not use these scenarios as independent validation evidence for real-world groundwater conditions.
+
+The supplied CSV itself must be added at the path above. This section documents the intended placement and interpretation; it does not claim that the CSV has been uploaded.
