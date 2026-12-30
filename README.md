@@ -221,6 +221,9 @@ https://github.com/educationsha
 AI & Autonomous System Software Lead, **EducationSha Tech Solutions**, Chennai, India  
 Ph.D. in Computer Science & Engineering
   
+AI & Autonomous System Software Lead, **EducationSha Tech Solutions**, Chennai, India  
+Ph.D. in Computer Science & Engineering
+  
 AI Researcher & Engineer | Environmental AI | Computer Vision | UAV Intelligence | Edge AI
 
 GitHub: https://github.com/educationsha
